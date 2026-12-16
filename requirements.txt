@@ -1,7 +1,7 @@
-streamlit
+streamlit>=1.50
 pandas
+numpy
 requests
 pillow
-numpy
 scikit-image
 matplotlib
